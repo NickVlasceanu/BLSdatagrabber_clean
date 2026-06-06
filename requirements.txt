@@ -1,0 +1,4 @@
+curl_cffi>=0.15.0
+beautifulsoup4>=4.14.0
+pandas>=3.0.0
+openpyxl>=3.1.0

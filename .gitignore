@@ -1,0 +1,6 @@
+# Excel files
+US-Base-Occupations-*.xlsx
+
+# Data
+processed/
+bls_data/
